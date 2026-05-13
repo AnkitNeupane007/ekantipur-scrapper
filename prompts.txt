@@ -1,0 +1,15 @@
+1. Give me boilerplate code to extract the following information from the given url. The HTML strcuture is:
+
+                            <The HTML of the /entertainment page>
+
+Extract the title, image_url, category and author of top k posts and structure them in a JSON. 
+
+2. 1. Give me boilerplate code to extract the following information from the given url. The HTML strcuture is:
+
+                            <The HTML of the /cartoon page>
+
+Extract the title, image_url, author of top most cartoon and structure it in JSON.
+
+3. Double check if this code handles dynamic loading and error handling properly. If not add improvements else ignore.
+
+Note: Prompts were iteratively refined while inspecting DOM structure using browser dev tools and Cursor AI assistance.
